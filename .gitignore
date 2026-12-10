@@ -1,0 +1,6 @@
+.venv/
+.venv-agent/
+.env_f/
+__pycache__/
+*.py[cod]
+.DS_Store

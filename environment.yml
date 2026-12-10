@@ -1,0 +1,15 @@
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - jupyterlab
+  - pip:
+      - numpy>=1.26,<3
+      - pandas>=2.2,<4
+      - scipy>=1.12,<2
+      - statsmodels>=0.14.4,<1
+      - matplotlib>=3.9,<4
+      - langgraph>=1.3,<2
+      - langchain-ollama>=1.2,<2
