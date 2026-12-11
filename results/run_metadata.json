@@ -1,0 +1,23 @@
+{
+  "first_quarter": "1985Q1",
+  "last_quarter": "2026Q3",
+  "backtest_start": "2000Q1",
+  "backtest_end": "2026Q3",
+  "selected_full_sample_lags": {
+    "unemployment": 1,
+    "gdp_growth": 1,
+    "interest": 1
+  },
+  "scenario_probabilities": {
+    "baseline": 0.6,
+    "adverse": 0.25,
+    "upside": 0.15
+  },
+  "model_order": [
+    1,
+    1,
+    0
+  ],
+  "data_mode": "downloaded current vintage",
+  "run_utc": "2026-12-09T16:28:22.355674+00:00"
+}
